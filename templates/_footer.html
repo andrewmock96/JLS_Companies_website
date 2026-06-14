@@ -1,0 +1,16 @@
+<footer>
+    <div class="footer-layout">
+        <div class="footer-brand">
+            <div class="brand-lockup footer-lockup"><span class="brand-mark">JLS</span><span><strong>JLS Companies</strong><small>Professional Painting</small></span></div>
+            <p>Careful preparation, clean lines, and lasting finishes for homes and businesses across the Phoenix metro.</p>
+        </div>
+        <div class="footer-column">
+            <h3>Explore</h3><a href="/">Home</a><a href="/services">Services</a><a href="/gallery">Our Work</a><a href="/contact">Free Estimate</a>
+        </div>
+        <div class="footer-column">
+            <h3>Contact</h3>{% if business_phone and business_phone_display %}<a href="tel:{{ business_phone }}">{{ business_phone_display }}</a>{% endif %}{% if business_email %}<a href="mailto:{{ business_email }}">{{ business_email }}</a>{% endif %}<a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 JLS Companies. All rights reserved.</p><p>Serving Phoenix and surrounding communities</p></div>
+</footer>
+<script src="{{ url_for('static', filename='js/site-common.js') }}" defer></script>

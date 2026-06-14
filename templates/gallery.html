@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#17231f">
+<title>Painting Project Gallery | JLS Companies Phoenix</title><meta name="description" content="Explore interior, exterior, and commercial painting inspiration from JLS Companies in Phoenix, Arizona."><link rel="canonical" href="{{ site_url }}/gallery">{% include "_favicons.html" %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"><link rel="stylesheet" href="{{ url_for('static', filename='css/approved-layout.css') }}"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet"></head>
+<body>{% include "_header.html" %}<main class="page-surface painting-site"><section class="page-heading"><span class="eyebrow">Our Work</span><h1>Fresh color. Clean details. Thoughtful finishes.</h1><p>A look at the spaces and surfaces we help transform across the Phoenix metro.</p></section>
+<section class="painting-gallery">
+<figure class="gallery-wide"><img src="{{ url_for('static', filename='images/painting/phoenix-home-hero.png') }}" alt="Freshly painted Phoenix stucco home"><figcaption>Exterior Repaint</figcaption></figure>
+<figure><img src="{{ url_for('static', filename='images/painting/interior-painting.png') }}" alt="Freshly painted living room"><figcaption>Interior Refresh</figcaption></figure>
+<figure><img src="{{ url_for('static', filename='images/painting/exterior-painting.png') }}" alt="Exterior painting preparation"><figcaption>Stucco & Exterior</figcaption></figure>
+<figure class="gallery-wide"><img src="{{ url_for('static', filename='images/painting/commercial-painting.png') }}" alt="Freshly painted commercial storefront"><figcaption>Commercial Exterior</figcaption></figure>
+</section><section class="paint-cta"><h2>Picture a fresh finish on your property.</h2><a href="/contact" class="cta-btn">Start Your Project</a></section></main>{% include "_footer.html" %}</body></html>

@@ -1,0 +1,29 @@
+<div class="top-banner">
+    <span class="service-area">Proudly serving Phoenix and the Valley</span>
+    <div class="banner-right">
+        {% if business_phone and business_phone_display %}<a href="tel:{{ business_phone }}" class="banner-phone">{{ business_phone_display }}</a>{% endif %}
+        {% if request.path != '/contact' %}<a href="/contact" class="banner-btn">Free Estimate</a>{% endif %}
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-links mobile-nav">
+        <a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">Home</a>
+        <a href="/services" class="nav-link {% if request.path == '/services' %}active{% endif %}">Services</a>
+        <a href="/gallery" class="nav-link {% if request.path == '/gallery' %}active{% endif %}">Our Work</a>
+        <a href="/contact" class="nav-link {% if request.path == '/contact' %}active{% endif %}">Contact</a>
+    </nav>
+</div>
+<header>
+    <div class="header-container">
+        <a href="/" class="brand-lockup" aria-label="JLS Companies home">
+            <span class="brand-mark">JLS</span>
+            <span><strong>JLS Companies</strong><small>Professional Painting</small></span>
+        </a>
+        <nav class="nav-links desktop-nav">
+            <a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">Home</a>
+            <a href="/services" class="nav-link {% if request.path == '/services' %}active{% endif %}">Services</a>
+            <a href="/gallery" class="nav-link {% if request.path == '/gallery' %}active{% endif %}">Our Work</a>
+            <a href="/contact" class="nav-link {% if request.path == '/contact' %}active{% endif %}">Contact</a>
+        </nav>
+    </div>
+</header>
+<script src="{{ url_for('static', filename='js/site-nav.js') }}" defer></script>

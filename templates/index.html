@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#17231f"><title>JLS Companies | Phoenix Painting Contractor</title>
+    <meta name="description" content="JLS Companies provides professional interior, exterior, and commercial painting services throughout the Phoenix, Arizona metro area.">
+    <link rel="canonical" href="{{ site_url }}/">{% include "_favicons.html" %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"><link rel="stylesheet" href="{{ url_for('static', filename='css/approved-layout.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>{% include "_header.html" %}
+<main class="page-surface painting-site">
+    <section class="paint-hero">
+        <img src="{{ url_for('static', filename='images/painting/phoenix-home-hero.png') }}" alt="Freshly painted stucco home in Phoenix Arizona">
+        <div class="paint-hero-copy"><span class="eyebrow">Phoenix, Arizona Painting Contractor</span><h1>A better finish starts with better preparation.</h1><p>Interior, exterior, and commercial painting delivered with careful workmanship and a clean, straightforward process.</p><div class="hero-actions"><a href="/contact" class="cta-btn">Get a Free Estimate</a><a href="/services" class="text-link">Explore Services</a></div></div>
+    </section>
+    <section class="trust-strip"><span>Detailed Preparation</span><span>Premium Coatings</span><span>Respectful Crews</span><span>Clean Job Sites</span></section>
+    <section class="paint-intro animate-on-scroll"><span class="eyebrow">Painted With Purpose</span><h2>Color changes a room. Craftsmanship changes how it feels.</h2><p>From refreshing a single room to protecting an entire stucco exterior, JLS Companies brings steady communication, sharp lines, and durable finishes to every project.</p></section>
+    <section class="paint-services">
+        <article class="paint-service-card animate-on-scroll"><img src="{{ url_for('static', filename='images/painting/exterior-painting.png') }}" alt="Professional exterior painter working on a Phoenix stucco home"><div><span>01</span><h3>Exterior Painting</h3><p>Sun-ready coatings and thorough prep for stucco, siding, trim, doors, and more.</p></div></article>
+        <article class="paint-service-card animate-on-scroll"><img src="{{ url_for('static', filename='images/painting/interior-painting.png') }}" alt="Freshly painted modern living room"><div><span>02</span><h3>Interior Painting</h3><p>Smooth walls, crisp trim, and a careful process that respects your home.</p></div></article>
+        <article class="paint-service-card animate-on-scroll"><img src="{{ url_for('static', filename='images/painting/commercial-painting.png') }}" alt="Freshly painted commercial storefront"><div><span>03</span><h3>Commercial Painting</h3><p>Professional finishes scheduled around your customers, tenants, and operations.</p></div></article>
+    </section>
+    <section class="paint-process"><div><span class="eyebrow">Our Process</span><h2>Simple from estimate to final walkthrough.</h2></div><ol><li><strong>Walk the project</strong><span>We listen, inspect surfaces, and build a clear estimate.</span></li><li><strong>Prepare it right</strong><span>We protect, patch, sand, caulk, and prime where needed.</span></li><li><strong>Paint and review</strong><span>We apply a lasting finish, clean up, and walk it with you.</span></li></ol></section>
+    <section class="paint-cta animate-on-scroll"><span class="eyebrow">Ready For A Fresh Start?</span><h2>Let’s give your space a finish you’re proud of.</h2><a href="/contact" class="cta-btn">Request Your Free Estimate</a></section>
+</main>{% include "_footer.html" %}</body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#17231f">
+<title>Painting Services in Phoenix, AZ | JLS Companies</title><meta name="description" content="Interior, exterior, cabinet, commercial, and stucco painting services from JLS Companies in Phoenix, Arizona."><link rel="canonical" href="{{ site_url }}/services">{% include "_favicons.html" %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"><link rel="stylesheet" href="{{ url_for('static', filename='css/approved-layout.css') }}"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet"></head>
+<body class="page-services">{% include "_header.html" %}<main class="page-surface painting-site"><section class="page-heading"><span class="eyebrow">What We Paint</span><h1>Professional painting built for life in the Valley.</h1><p>Every lasting paint job starts below the surface. We pair thorough preparation with quality coatings selected for your space and the Arizona climate.</p></section>
+<section class="service-detail-grid">
+{% for item in [
+('Interior Painting','Walls, ceilings, trim, doors, and accent features finished cleanly with minimal disruption to your home.','images/painting/interior-painting.png'),
+('Exterior Painting','Complete exterior refreshes with careful stucco repair, caulking, masking, priming, and UV-resistant coatings.','images/painting/exterior-painting.png'),
+('Commercial Painting','Reliable interior and exterior painting for offices, retail spaces, multifamily properties, and light industrial buildings.','images/painting/commercial-painting.png'),
+('Cabinet Refinishing','A smooth, durable sprayed finish that gives kitchens and built-ins a fresh new look without a full replacement.','images/painting/interior-painting.png'),
+('Stucco & Drywall Repair','Cracks, patches, and surface imperfections repaired before painting so your new finish looks right and lasts longer.','images/painting/exterior-painting.png'),
+('HOA & Property Repaints','Consistent, professional repainting for property managers, associations, rentals, and community spaces.','images/painting/commercial-painting.png')
+] %}
+<article class="service-detail animate-on-scroll"><img src="{{ url_for('static', filename=item[2]) }}" alt="{{ item[0] }} by JLS Companies" loading="lazy"><div><h2>{{ item[0] }}</h2><p>{{ item[1] }}</p><a href="/contact">Request an estimate</a></div></article>{% endfor %}
+</section><section class="paint-cta"><h2>Not sure what your project needs?</h2><p>We’ll walk the property with you and recommend a practical scope.</p><a href="/contact" class="cta-btn">Schedule a Free Estimate</a></section></main>{% include "_footer.html" %}</body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#17231f">
+    <title>Contact | JLS Companies Phoenix</title>
+    <meta name="description" content="Contact page for JLS Companies, a professional painting company serving the Phoenix metro area.">
+    <link rel="canonical" href="{{ site_url }}/contact">
+    {% include "_favicons.html" %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/approved-layout.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% include "_header.html" %}
+    <main class="page-surface painting-site contact-page">
+        <section class="contact-heading">
+            <span class="eyebrow">Start A Conversation</span>
+            <h1>Tell us about your painting project.</h1>
+            <p>This page is ready for the new company’s contact details and form destination. Until those are connected, the form below will not collect or send information.</p>
+        </section>
+
+        <section class="contact-layout">
+            <aside class="contact-details">
+                <span class="eyebrow">Contact Details</span>
+                <h2>JLS Companies</h2>
+                <dl>
+                    <div><dt>Phone</dt><dd>To be added</dd></div>
+                    <div><dt>Email</dt><dd>To be added</dd></div>
+                    <div><dt>Hours</dt><dd>To be added</dd></div>
+                    <div><dt>Service Area</dt><dd>Phoenix metro area</dd></div>
+                </dl>
+            </aside>
+
+            <div class="estimate-form-panel">
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        <div class="form-messages">
+                            {% for category, message in messages %}<p class="form-message {{ category }}">{{ message }}</p>{% endfor %}
+                        </div>
+                    {% endif %}
+                {% endwith %}
+
+                <div class="estimate-form" aria-describedby="form-status">
+                    <div class="form-row">
+                        <label>First Name<input type="text" autocomplete="given-name"></label>
+                        <label>Last Name<input type="text" autocomplete="family-name"></label>
+                    </div>
+                    <div class="form-row">
+                        <label>Email<input type="email" autocomplete="email"></label>
+                        <label>Phone<input type="tel" autocomplete="tel"></label>
+                    </div>
+                    <label>Project Type
+                        <select>
+                            <option value="" selected>Select a project type</option>
+                            <option>Interior Painting</option>
+                            <option>Exterior Painting</option>
+                            <option>Commercial Painting</option>
+                            <option>Cabinet Refinishing</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+                    <label>Project Address<input type="text" autocomplete="street-address"></label>
+                    <label>Tell Us About The Project<textarea rows="5"></textarea></label>
+                    <p id="form-status" class="form-offline-note"><strong>Form delivery is not connected.</strong> The submit button will be enabled after the new company’s contact system is configured.</p>
+                    <button type="button" disabled>Request Estimate</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    {% include "_footer.html" %}
+</body>
+</html>
